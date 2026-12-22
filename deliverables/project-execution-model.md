@@ -14,7 +14,7 @@ Human or AI contributors carry the relevant goal, decisions and their reasons, e
 
 ## The Project Journey
 
-![Project Execution Model: Define, Design, Mock, Prepare Tests, Implement, and Deliver, with planning, review, and testing throughout. Findings can reopen any affected step.](assets/project-execution-model-overview.png)
+![Project Execution Model: Define, Design, Mock, Prepare Tests, Implement, and Deliver, with planning, review, and testing throughout. Findings can reopen any affected step. Subprojects use the same six steps.](assets/project-execution-model-overview.png)
 
 Six recurring steps connect the choice of what to pursue with a reviewed approach, prepared checks, a real result and evidence from use:
 
@@ -31,7 +31,7 @@ Six recurring steps connect the choice of what to pursue with a reviewed approac
 
 The order shows how the work builds within **one iterative process**. It does not require each step to finish before another begins: tests can develop with early expectations, and implementation and delivery can overlap. Findings can also send work back: a review can change the design, a test can challenge an assumption, and actual use can reopen the original need. Revisit only affected work and retain what still holds. One contribution may already be in use while another is being designed. At any point, the decision may be to continue, investigate, revise, pause, or stop.
 
-For the next commitment, ask: **what evidence and review are needed, what already applies, and what is the simplest credible way to cover the rest?** Use the [coverage and stopping guidance](#cover-the-system-and-its-parts), [readiness rules](#check-readiness-before-committing) and [guidance on scale](#apply-the-model-at-a-useful-scale) to judge the effort and whether the action is ready. Completing a named step does not replace that judgment.
+For the next commitment, ask: **what evidence and review are needed, what already applies, and what is the simplest credible way to cover the rest?** Use the [coverage and stopping guidance](#cover-the-system-and-its-parts), [readiness rules](#check-readiness-before-committing) and [guidance on scale and subprojects](#apply-the-model-at-a-useful-scale) to judge the effort and whether the action is ready. Completing a named step does not replace that judgment.
 
 **A Small Change in Practice**
 
@@ -141,7 +141,9 @@ The early-arrival problem also reveals a dependency on the kitchen. Such depende
 
 Guidance helps people and systems take part in the arrangement. The design identifies what intended users and participants need, including operators, maintainers, AI agents or connected systems where relevant. The form and detail of that guidance fit their tasks and conditions: signs or prompts, assistance or training, operating instructions or interface specifications. Users cannot be assumed to read a manual. Reuse suitable guidance; separate documents for each role are not required. Current guidance needs to be findable without reconstructing project history.
 
-The experience and structure develop together, within feasibility and resource limits. The team keeps the whole arrangement in view while working out detail incrementally. The design also includes plans for delivery, adoption, support and recovery if the result fails, where relevant. Substantial subsystems can use the [full execution cycle within their own scope](#apply-the-model-at-a-useful-scale).
+The experience and structure develop together, within feasibility and resource limits. The team keeps the whole arrangement in view while working out detail incrementally. The design also includes plans for delivery, adoption, support and recovery if the result fails, where relevant.
+
+Work on part of the system becomes a [subproject](#apply-the-model-at-a-useful-scale) when it needs decisions of its own and involves meaningful uncertainty or a consequential commitment. The same six steps apply within that smaller scope.
 
 ### Mock
 
@@ -297,14 +299,14 @@ The summaries explain the concepts; the expandable Working Guidance contains the
 | Design how the system and its parts work | [Design](#design) |
 | Choose how much preparation is enough | [Coverage and stopping conditions](#cover-the-system-and-its-parts) and [scale and reuse](#apply-the-model-at-a-useful-scale) |
 | Continue work, hand it over or close the project | [Advance With Evidence](#advance-with-evidence), [connected use and maintenance](#use-and-maintain-mocks-and-checks), [acceptance, handover and closure](#deliver), and the [handover note](#example-a-handover-note) |
-| Coordinate contributions and changes across teams | [Affected decisions](#decisions-and-commitments), [coordinated updates](#use-and-maintain-mocks-and-checks), and [contributions within a larger project](#apply-the-model-at-a-useful-scale) |
+| Coordinate contributions and changes across teams | [Affected decisions](#decisions-and-commitments), [coordinated updates](#use-and-maintain-mocks-and-checks), and [decisions across project levels](#apply-the-model-at-a-useful-scale) |
 | Monitor use and assess benefits | [Delivery and outcome review](#deliver) and [After the Project Closes](#after-the-project-closes) |
 | Review a design through mocks | [Coverage and stopping conditions](#cover-the-system-and-its-parts) and [review findings](#review-and-carry-findings-forward) |
 | Agree and prepare checks | [Test development](#develop-tests-throughout), the [implementation contract](#agree-on-the-implementation-contract), [scenarios](#prepare-scenario-checks), and [assessment validation](#validate-assessments) |
 | Understand an unexpected result | [Investigate findings](#use-and-maintain-mocks-and-checks) and [interpret results](#interpret-results) |
 | Make a consequential commitment | [Readiness, required checks and exceptions](#check-readiness-before-committing) and [live-service timing](#live-services) |
 | Replace stand-ins and interpret their evidence | [Progressive replacement and evidence limits](#replace-mocks-with-reality-progressively) and [mock/test relationships](#connect-mocks-and-tests) |
-| Work within a larger project or system | [Apply the Model at a Useful Scale](#apply-the-model-at-a-useful-scale) |
+| Decide when to use a subproject and how it fits into the larger project | [Apply the Model at a Useful Scale](#apply-the-model-at-a-useful-scale) |
 
 The guidance relies on a current view of the project's scope, assumptions, decisions and evidence. Manage the project's dependencies, resources, budget, risks and communication throughout the work. Address relevant safety, privacy, security, accessibility and other obligations.
 
@@ -504,7 +506,7 @@ Mock coverage follows the system defined in [Design](#design). It must let peopl
 
 The coverage includes the whole system and every part, down to smaller parts at every level. Each part’s own purpose and responsibilities need consideration as its design develops. Being small does not remove it from consideration.
 
-Simple mocks or rehearsals prioritize coverage over polish. Start with the current design and applicable review evidence. One mock or still-applicable evidence can cover several parts when the review addresses each part’s significant aspects and interactions under relevant conditions. This coverage can be reused; a separate mock, repeated review or [full execution cycle](#apply-the-model-at-a-useful-scale) is not required merely because the design has several parts.
+Simple mocks or rehearsals prioritize coverage over polish. Start with the current design and applicable review evidence. One mock or still-applicable evidence can cover several parts when the review addresses each part’s significant aspects and interactions under relevant conditions. This coverage can be reused. Having several parts in a design does not by itself require a separate mock, repeated review or [subproject](#apply-the-model-at-a-useful-scale) for each part.
 
 Coverage also gives mock preparation a stopping point. For the [next commitment](#check-readiness-before-committing), identify any significant aspect still unreviewed or material question left unanswered. Further detail or review addresses those remaining needs. Stop adding detail when applicable review covers them. Design changes, changed conditions or new findings reopen the affected coverage; retain what still applies. Exploration follows risk, uncertainty and what further evidence could change. Naming more parts alone does not require more mocks or reviews, but an uncovered responsibility or interaction still needs attention.
 
@@ -571,15 +573,32 @@ The note keeps permission, reasons, scoped results and follow-up together, with 
 
 ### Apply the Model at a Useful Scale
 
-Some parts of a project need decisions of their own about what to make, how it should work and how to check it. The same model can guide that smaller piece of work while keeping it connected to the larger project.
+Some parts of a project need decisions of their own about what to make, how it should work and how to check it. When that work involves meaningful uncertainty or a consequential commitment, it becomes a **subproject**. The same six steps recur within that smaller scope, even when the need arises during implementation. A minor, well-understood task needs no cycle of its own.
 
-Substantial contributions—including subsystems and work within implementation—use the same six recurring steps within their own scope when they have meaningful uncertainty or consequential commitments. A subsystem can itself contain substantial contributions that use the same approach. A minor, well-understood task needs no nested cycle.
+A project can have several subprojects. Each can have subprojects of its own. A subproject’s **parent** is the project or subproject that directly contains it.
 
-This local work inherits the parent project's or system's relevant goals, requirements, constraints, decisions, interfaces and evidence. These guide its scope and responsibilities and the agreement on its checks.
+The subproject inherits its parent’s relevant goals, requirements, constraints, decisions, interfaces and evidence. These guide its scope, responsibilities and agreed checks.
 
-A finding that challenges an inherited decision goes back to the parent project or system for review. The contribution returns its real result, checks and evidence. The parent still integrates and verifies the combined outcome.
+When a finding challenges an inherited decision, use the [existing agreement or records](#records-and-handoffs) to find [who has authority to resolve it](#define). That may be several levels up. Take the question to them and use their answer to [revisit the affected work](#decisions-and-commitments).
 
-The level of coordination and checking follows risk, uncertainty and complexity. Combine activities and records while covering relevant responsibilities. Reuse applicable evidence and existing records; a separate document, team or ceremony is not required for each step.
+Each subproject returns its real result, checks and evidence to its parent. The parent integrates the work and [verifies the combined result](#implement).
+
+> **Who can see the class list?** A school is adding attendance tracking to its app. The team is building the agreed parts that don’t depend on who can see the list (**Implement**).
+>
+> One subproject covers the API, the interface the app will use to request class lists. While work on the app continues, the team reviews sample replies (**Mock**). How can the app tell an empty list from a refusal to share it?
+>
+> Within the API, access control is a subproject of its own. The team must decide how to check whether a teaching assignment is still active when a request arrives. During **Prepare Tests**, they spot a gap in the school’s rule. Substitute teachers can see the list on the day they teach. Does access end with the assignment or at the end of the day?
+>
+> The existing API agreement says the school sets the access rule. When the team asks, the school decides that access ends with the assignment.
+>
+> In the revised mock, the same substitute requests the same empty class list twice. The team reviews both replies.
+>
+> - **At 2:59**, the API should return an empty list and the app should show “No pupils listed.”
+> - **At 3:00**, when the assignment ends, the API should refuse the request and the app should show “Access ended.”
+>
+> Before implementing the rule, the team prepares both checks. Once the rule is in place, they check the real API’s replies, then repeat both requests through the app to verify the messages on the substitute’s screen.
+
+Risk, uncertainty and complexity guide how much coordination and checking the work needs. Reuse existing records and evidence that still apply. People can combine activities and records while covering their responsibilities. A subproject can share its parent’s team and schedule. There’s no need for a special template or a separate document or meeting for each step.
 
 ## Boundary
 
