@@ -193,9 +193,11 @@ Checks also cover [whether intended participants can use the result](#agree-on-t
 >
 > A numbered bag alone cannot satisfy the first check: they must follow the food through to its recipient. They write the scope on the checklist and keep it beside the reviewed sketch; together these record the increment's contract. They note when each check applies and separate rehearsal results from live results.
 >
-> Brief packing pauses are allowed, but each resulting backlog of orders waiting to be packed must clear within five minutes of the interruption that started it. Further pickup enquiries do not reset the clock. If that limit is exceeded or a new order misses its quoted time, staff pause the pickup change and call the owner. Recording and the owner's comparison timings count within the same agreed hours and budget.
+> Packing can pause briefly. Each backlog of orders waiting to be packed must clear **within five minutes of the interruption that started it**. Further pickup enquiries do not reset the clock. If that limit is exceeded or a new order misses its quoted time, staff pause the pickup change and call the owner.
 >
-> The owner prepares the recording sheet and tries it from arrival at the entrance through collection or leaving without food. Every attempt is captured. During the live trial, recorded times must also match the owner's comparison timings within ten seconds. All five checks must pass during busy service before the setup is accepted for regular use.
+> The owner prepares the recording sheet and tries it out. It captures every attempt, from arrival at the entrance to collection or leaving without food. During the live trial, the owner will keep an independent record. Each time on the staff sheet must be **within ten seconds** of the owner’s time. Keeping and comparing both records must fit within the agreed staff hours and budget.
+>
+> All five checks must pass during busy service before the setup is accepted for regular use. The team can’t count on someone arriving early or leaving empty-handed. They agree to test both situations during the rush, with a colleague playing the customer if needed. The owner will keep test visits separate from the customer figures.
 
 #### Prepare the Next Scenario
 
@@ -241,11 +243,25 @@ Where relevant, verification also covers documentation, quality and readiness fo
 >
 > Then part of an order number folds underneath a bag. The packer misreads it and hands the bag to the wrong customer.
 >
-> The failed handover leads to another check: **do numbers stay readable when bags are stacked and carried?** The current labels fail. Staff move them higher on the bags and update the sketch. They add the visibility check beside the handover check, then repeat both and any other affected checks. This time, both pass in the small trial. The missing-order rehearsal result still applies: moving the labels changes neither the kitchen check nor the customer update.
+> “I didn’t order a sandwich.” The packer pauses pickup and calls the owner. They check the order slips. The sandwich belongs to the next customer. Under the café’s usual food-handling rules, staff set the returned bag aside and the kitchen makes a fresh sandwich. Staff confirm both customers’ numbers and give each the right food.
 >
-> **Check the Full Lunch Service.** Once the small trial passes, they run a full lunchtime trial, checking customer routing and how the kitchen, packing, and pickup work together. All five checks pass during that lunch. Of 20 collection arrivals, 18 receive food within five minutes; two take longer and none leave without food.
+> The owner records the failed handover. The team adds a question to the checklist. **Do the numbers stay readable when bags are stacked and carried?** Another number folds out of sight. Staff move the labels higher and update the sketch.
 >
-> Staff also observe two brief pauses in packing during longer pickup enquiries. New orders wait, but each backlog clears within five minutes of the interruption that started it and the orders stay within their quoted preparation times. Staff recording and the owner's comparison timings fit within the agreed hours and budget, without extra staff hours. One lunch does not establish the first week's benefit.
+> Once every number stays visible and staff match each bag correctly in a walk-through, the owner authorizes a few more real orders. The team repeats the visibility, handover and other affected checks with those orders. All pass.
+>
+> The new labels don’t affect the missing-order routine, so the rehearsal result still applies. Can the packer manage it in the rush?
+>
+> <a name="cafe-lunch-trial"></a>**Check the Full Lunch Service.** At the height of the lunch rush, a customer arrives early. Hers is the only order missing from pickup that lunch. The packer checks with the kitchen, learns that her soup is still heating and lets her know. She collects it a few minutes later.
+>
+> While the queue is still long, a colleague joins the pickup line and leaves empty-handed as planned. Staff record the arrival and departure on the same sheet. No actual customer leaves without food.
+>
+> All 20 collection customers find the right queue. The packer matches each order by number and hands it to the right customer. Every order passes the café’s food-handling checks.
+>
+> The owner’s independent record matches the staff sheet for all 20 customers and the separate test visit. No time differs by more than ten seconds.
+>
+> Two longer pickup enquiries briefly interrupt packing. Each time, the packer clears the backlog within five minutes of the interruption that started it. New orders meet their quoted preparation times. Even with the test visit and both records to keep and compare, the team stays within the agreed staff hours and budget.
+>
+> All five checks pass. Of the 20 customers, 18 receive food within five minutes of arriving at the café and two take longer. One lunch does not establish the first week's benefit.
 
 ### Deliver
 
@@ -469,7 +485,7 @@ The trial's findings are reviewed for what was established under its conditions 
 
 #### At the Café — Judge the Next Commitment
 
-Using the [full-lunch trial evidence](#implement), the owner compares three possible next commitments.
+Using the [full-lunch trial evidence](#cafe-lunch-trial), the owner compares three possible next commitments.
 
 ##### Another Limited Trial
 
@@ -561,11 +577,11 @@ For the [owner's decision after the full-lunch trial](#check-readiness-before-co
 
 > **Pickup handover — café owner to staff**
 >
-> I approve regular use of the current setup within existing staff hours and budget. Use the updated sketch and [checklist](#example-the-pickup-agreement) for the [reviewed flow](#mock); the permanent counter refit remains deferred.
+> I approve regular use of the current setup within existing staff hours and budget. Use the updated sketch and checklist for the [reviewed flow](#mock). The checklist now asks whether order numbers stay readable when bags are stacked and carried. The permanent counter refit remains deferred.
 >
-> **Passed:** the five agreed checks in the [full-lunch trial](#implement). Packing briefly paused, but the queue cleared without extra staff hours. This supports monitored use of the inexpensive, reversible setup.
+> **Passed:** the five agreed checks in the [full-lunch trial](#cafe-lunch-trial). The packer checked with the kitchen and told a customer why her order wasn’t ready. Staff correctly recorded a colleague’s planned departure. Packing briefly paused, but the queue cleared without extra staff hours. This supports monitored use of the inexpensive, reversible setup.
 >
-> **Pending:** the [first-week benefit check](#define). Record every collection attempt from café arrival to handover or leaving without food, and watch packing against our five-minute backlog limit and quoted new-order times. If packing cannot keep up or a [required operating check](#check-readiness-before-committing) fails, pause the affected work and call me.
+> **Pending:** the [first-week benefit check](#define). Record every collection attempt from café arrival to handover or leaving without food. Watch the [five-minute backlog limit](#example-the-pickup-agreement) and the times we quote for new orders. If packing cannot keep up or a required operating check fails, pause the affected work and call me.
 >
 > At the end of the first week of regular use, I’ll compare the waiting times with our target, review packing and decide whether to continue, improve, reconsider or stop. Setup work can close after handover; I retain this review.
 
