@@ -1,6 +1,6 @@
 # Project Execution Model
 
-*Version 2.0.0 — Published Deliverables and Project Structure | Released 11 November 2026*
+*Version 2.1.0 — Subprojects and Agent Facilitation | Released 27 December 2026*
 
 *Initial release: 22 September 2026*
 

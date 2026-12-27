@@ -4,7 +4,7 @@ The Project Execution Model helps people turn a need into a working result
 and learn whether it produces the intended benefit. Use it for projects in any
 field, from one-person efforts to work shared by human or AI contributors.
 
-For a published version, use the [released model and illustrations](deliverables/README.md).
+Read **[PEM v2.1.0 — Subprojects and Agent Facilitation](https://github.com/shpoont/project-execution-model/blob/v2.1.0/deliverables/project-execution-model.md)**.
 The section links below open the [model in this working tree](deliverables/project-execution-model.md),
 which may include unreleased changes.
 
@@ -45,6 +45,11 @@ emerge. Findings can reopen any affected decision: revisit that work and keep
 what still applies. Carry the relevant goal, decisions and their reasons,
 evidence, and open questions between steps and contributors.
 
+When part of the work needs its own decisions and involves meaningful
+uncertainty or a consequential commitment, apply the six steps to it as a
+[subproject](deliverables/project-execution-model.md#apply-the-model-at-a-useful-scale).
+Its parent checks how the results work together.
+
 [Before a consequential commitment](deliverables/project-execution-model.md#check-readiness-before-committing),
 confirm that the approach and dependencies are ready, resources are available,
 authorization is in place, and the required evidence is sufficient. A passed
@@ -60,17 +65,17 @@ reference for the complete guidance.
 
 ## Using PEM With AI Agents
 
-The optional [agent instructions](deliverables/agent-instructions.md) ask agents
-to guide project decisions, handle routine requests directly and help a fresh
-agent pick up the work. See [how to try them](deliverables/README.md#using-pem-with-ai-agents)
-in your project.
+The [optional agent instructions](https://github.com/shpoont/project-execution-model/blob/v2.1.0/deliverables/agent-instructions.md)
+ask agents to guide decisions, handle routine requests directly and leave a
+short project map for the next chat. This guidance is experimental.
+See [how to try it](deliverables/README.md#using-pem-with-ai-agents).
 
 ## Documents
 
-- [Published results](deliverables/README.md) — tagged models, illustrations and earlier versions.
+- [Published results](deliverables/README.md) — the model, illustrations, agent instructions and earlier versions.
 - [Model in this working tree](deliverables/project-execution-model.md)
   — the full model, worked examples, and detailed guidance.
-- [Release notes](https://github.com/shpoont/project-execution-model/releases/tag/v2.0.0)
+- [Release notes](https://github.com/shpoont/project-execution-model/releases/tag/v2.1.0)
   — changes in the current release.
 - [Decision log](docs/decision-log.md) — lasting decisions and their rationale.
   The model document contains the guidance to use.

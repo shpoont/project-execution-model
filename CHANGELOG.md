@@ -3,6 +3,35 @@
 Versioned summaries of model and repository changes. For lasting decisions and their
 rationale, see the [decision log](docs/decision-log.md).
 
+## [v2.1.0 — Subprojects and Agent Facilitation](https://github.com/shpoont/project-execution-model/releases/tag/v2.1.0) — 2026-12-27
+
+### Added
+
+- [Optional agent instructions](deliverables/agent-instructions.md) for guiding
+  project decisions and resuming work across chats. Projects that opt in use
+  a short `PEM.md` at the project root to point agents to the current work
+  and existing records. See the [setup instructions](deliverables/README.md#using-pem-with-ai-agents)
+  and [PR #40](https://github.com/shpoont/project-execution-model/pull/40).
+
+### Changed
+
+- Clarified [when to use a subproject](deliverables/project-execution-model.md#apply-the-model-at-a-useful-scale)
+  and updated the overview diagram. A school attendance example shows how
+  a question moves to the person who owns the decision and how each parent
+  verifies the combined result. [PR #38](https://github.com/shpoont/project-execution-model/pull/38)
+- Expanded the [café example](deliverables/project-execution-model.md#implement)
+  to show how staff correct a wrong handover, repeat the affected checks and
+  record what happened during the lunch rush. Staff count a planned test
+  visit separately from the 20 customers. The first week's benefit check
+  remains a separate decision.
+  [PR #39](https://github.com/shpoont/project-execution-model/pull/39)
+
+The six steps and published file paths are unchanged. The agent instructions
+are experimental. In one simulated handoff, fresh agents recovered the same
+booking rule with and without a project map. The map gave the next agent a
+clear starting point but required more writing. The final wording on map
+length and approval has not been retested.
+
 ## [v2.0.0 — Published Deliverables and Project Structure](https://github.com/shpoont/project-execution-model/releases/tag/v2.0.0) — 2026-11-11
 
 ### Changed

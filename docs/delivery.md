@@ -1,14 +1,15 @@
 # Delivery and Releases
 
-The result people receive is the model and its illustrations in
-[deliverables](../deliverables/README.md). The README is its short introduction.
+Each release includes the model and its illustrations in
+[deliverables](../deliverables/README.md). Starting with v2.1.0, releases also
+include optional [agent instructions](../deliverables/agent-instructions.md).
 GitHub releases and immutable version tags identify published versions; the
 working branch may contain changes that have not been released.
 
 ## Use and Acceptance
 
-The [published-results page](../deliverables/README.md) points to a tagged model,
-its images and release notes. Earlier releases retain their original paths.
+The [published-results page](../deliverables/README.md) links to the tagged
+files and release notes. Earlier releases retain their original paths.
 The model can be read as Markdown with a suitable viewer and needs no particular
 work-management system or AI runtime.
 

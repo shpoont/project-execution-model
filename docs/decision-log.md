@@ -853,3 +853,61 @@ usability for people unfamiliar with PEM, downstream migration or real-project e
 **Current records:** [project agreement](../PROJECT.md),
 [repository guide](README.md), [published results](../deliverables/README.md),
 [delivery](delivery.md) and [adoption checks](../evidence/project-structure-adoption.md).
+
+## D34 — 2026-12-22: Use Subprojects for Work That Needs Its Own Decisions
+
+**Adopted for v2.1.0.** Use **subproject** for work that needs its own
+decisions and involves meaningful uncertainty or a consequential commitment.
+Size alone is a poor guide to when the six steps in D24 should recur. A
+routine task can stay within its parent. A subproject can contain further
+subprojects.
+
+The person who can resolve a disputed decision may be several levels up.
+The immediate parent receives the result, checks and evidence. It integrates
+the work and verifies the combined result. Keeping those roles distinct lets
+unaffected work continue while the right person resolves the question.
+
+See [Apply the Model at a Useful Scale](../deliverables/project-execution-model.md#apply-the-model-at-a-useful-scale)
+and [PR #38](https://github.com/shpoont/project-execution-model/pull/38).
+
+## D35 — 2026-12-23: Show What the Café Trial Established
+
+**Adopted for v2.1.0.** Show how staff help both customers after a wrong
+handover, correct the label problem and repeat the affected checks before
+expanding the trial. Readers need to see what the team observed to judge the
+owner's decision to continue with the current setup.
+
+The colleague's planned departure tests whether staff can record someone
+leaving without food during the rush. Only actual customers count toward the
+waiting-time target. One lunch can support the operating decision while the
+owner still needs the first week's results to judge the benefit. The figures
+illustrate this café's decision and set no general threshold.
+
+See the [lunch trial](../deliverables/project-execution-model.md#cafe-lunch-trial)
+and [PR #39](https://github.com/shpoont/project-execution-model/pull/39).
+
+## D36 — 2026-12-27: Offer Agent Facilitation as an Optional Addition
+
+**Adopted for v2.1.0.** Publish one set of instructions for agents that
+guide decisions and resume work across chats. Keep it separate from the
+model so that people can use PEM without an agent, a particular tool or a
+required project file.
+
+For projects adopting the instructions, use `PEM.md` at the project root
+as a predictable starting point. Keep the map short and link to each
+fact's authoritative record. Treat questions about possible changes as
+proposals until the decision owner approves them.
+
+Keep the instructions experimental. In a simulated handoff, agents recovered
+the applicable booking rule with and without a project map. The map added
+writing, and in both cases agents treated a question as approval to expand
+the plan. These findings prompted the guidance on keeping the map short and
+waiting for approval. The effect of those changes remains untested.
+
+Release D34–D36 as **v2.1.0 — Subprojects and Agent Facilitation**. The
+optional instructions are a compatible addition. Existing paths, the six
+steps and the separate Project Structure baseline remain unchanged.
+
+See the [agent instructions](../deliverables/agent-instructions.md),
+[setup guidance](../deliverables/README.md#using-pem-with-ai-agents)
+and [PR #40](https://github.com/shpoont/project-execution-model/pull/40).
