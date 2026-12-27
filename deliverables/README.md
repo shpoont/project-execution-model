@@ -23,3 +23,20 @@ The [overview's editable source](../src/diagrams/project-execution-model-overvie
 is kept separately, with an [export guide](../src/README.md).
 Project agreements, checks and delivery records are linked
 from the [repository guide](../docs/README.md).
+
+## Using PEM With AI Agents
+
+The [agent instructions](agent-instructions.md) are optional and experimental.
+They are available in this working tree and are not part of v2.0.0.
+
+1. Make the [model](project-execution-model.md) and its [illustrations](assets/)
+   available to the agent. If you copy them, keep `assets/` beside the model.
+2. Add the contents of `agent-instructions.md` to your project's `AGENTS.md`
+   or equivalent standing instructions. Keep existing project guidance.
+3. Update the model link in the copied instructions. For example, if `AGENTS.md`
+   is at the project root and the model is in `docs/pem/`, use
+   `docs/pem/project-execution-model.md`.
+
+Agents following these instructions read and maintain `PEM.md` at the project
+root, creating it if needed. This short map points the next agent to the
+current work, decisions and open questions.

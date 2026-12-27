@@ -58,6 +58,13 @@ small shelf example and a fuller café story. Use
 [Main Concepts](deliverables/project-execution-model.md#main-concepts) as a working
 reference for the complete guidance.
 
+## Using PEM With AI Agents
+
+The optional [agent instructions](deliverables/agent-instructions.md) ask agents
+to guide project decisions, handle routine requests directly and help a fresh
+agent pick up the work. See [how to try them](deliverables/README.md#using-pem-with-ai-agents)
+in your project.
+
 ## Documents
 
 - [Published results](deliverables/README.md) — tagged models, illustrations and earlier versions.
